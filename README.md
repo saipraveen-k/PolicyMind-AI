@@ -7,6 +7,8 @@
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Type Checked: Mypy](https://img.shields.io/badge/type%20checked-mypy-blue)](https://mypy-lang.org/)
 
+![Demo](docs/demo.gif)
+
 > **🏆 Meta x PyTorch OpenEnv Hackathon Submission**
 
 A production-grade OpenEnv environment where AI agents perform multi-step reasoning on insurance/policy/legal documents to make informed decisions. PolicyMind AI simulates real-world insurance claim processing, requiring agents to extract information, match policy rules, and make justified decisions with confidence calibration.
