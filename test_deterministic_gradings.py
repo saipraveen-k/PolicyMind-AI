@@ -102,7 +102,7 @@ def test_deterministic_graders():
     return all_deterministic and all_in_range
 
 if __name__ == "__main__":
-    success = test_deterministic_gradings()
+    success = test_deterministic_graders()
     if success:
         print("\n🎉 PHASE 2 VALIDATION WILL PASS!")
     else:
