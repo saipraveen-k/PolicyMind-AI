@@ -19,7 +19,7 @@ Thank you for your interest in contributing to PolicyMind AI, a real-world OpenE
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - Git
 - Basic understanding of OpenEnv environments
 - Experience with insurance concepts (helpful but not required)

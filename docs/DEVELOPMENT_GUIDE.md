@@ -145,7 +145,7 @@ class HardTaskGrader:
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - Git
 - Docker (for containerized development)
 - IDE with Python support (VS Code, PyCharm, etc.)

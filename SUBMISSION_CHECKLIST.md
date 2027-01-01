@@ -171,7 +171,7 @@
 - [x] **requirements.txt**: All dependencies listed
 - [x] **Version Pinning**: Versions specified with `>=`
 - [x] **Lightweight**: No heavy ML models
-- [x] **Compatible**: Python 3.9+ compatible
+- [x] **Compatible**: Python 3.11+ compatible
 
 ### Dockerfile
 - [x] **Base Image**: `python:3.9-slim`
