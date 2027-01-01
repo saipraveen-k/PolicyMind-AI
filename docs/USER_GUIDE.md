@@ -18,7 +18,7 @@ PolicyMind AI is a sophisticated OpenEnv environment that simulates real-world i
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - Hugging Face token (HF_TOKEN)
 - Basic understanding of insurance concepts
 
